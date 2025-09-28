@@ -1,0 +1,31 @@
+{
+  "heartRate": [
+    { "time": "-30min", "value": 50 },
+    { "time": "-15min", "value": 60 },
+    { "time": "now", "value": 55 }
+  ],
+  "bloodOxygen": [
+    { "time": "-30min", "value": 97 },
+    { "time": "-15min", "value": 86 },
+    { "time": "now", "value": 99 }
+  ],
+  "fatigue": [
+    { "time": "-30min", "value": 2 },
+    { "time": "-15min", "value": 0 },
+    { "time": "now", "value": 4 }
+  ],
+  "activity": [
+    { "name": "Standing", "minutes": 10 },
+    { "name": "Walking", "minutes": 20 },
+    { "name": "Running", "minutes": 5 },
+    { "name": "Lying", "minutes": 15 }
+  ],
+  "specialStatus": [
+    { "subject": "Concentration", "value": 0.6 },
+    { "subject": "Resilience", "value": 0.5 },
+    { "subject": "Stress", "value": 0.4 },
+    { "subject": "Consciousness", "value": 0.7 },
+    { "subject": "Mobility", "value": 0.9 },
+    { "subject": "Fatigue", "value": 0.7 }
+  ]
+}
